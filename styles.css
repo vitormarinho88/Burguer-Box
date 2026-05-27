@@ -5,9 +5,9 @@
 }
 
 :root {
-    --primary: #ff6b35;
+    --primary: #1bc70e;
     --dark: #1a1a1a;
-    --gray: #6c757d;
+    --gray: #040406;
     --light: #f8f9fa;
     --radius: 16px;
     --shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
@@ -51,7 +51,7 @@ html {
 
 .btn:hover {
     filter: brightness(0.9);
-    transform: translateY(-2px);
+    transform: translateY(-5px);
 }
 
 .btn-outline {
@@ -71,9 +71,14 @@ html {
 }
 
 .logo {
-    font-size: 24px;
+    font-size: 34px;
     font-weight: 700;
 }
+
+.logo:hover{
+    color: #1bc70e;
+}
+
 
 header {
     position: fixed;
@@ -93,7 +98,7 @@ header nav {
 }
 
 header nav a {
-    font-weight: 600;
+    font-weight: 700;
 }
 
 header nav a:hover {
@@ -101,7 +106,7 @@ header nav a:hover {
 }
 
 .hero-wrapper {
-    background: linear-gradient(135deg, #fff9f5, white);
+    background: linear-gradient(135deg, #4cd259, white);
     padding-top: 80px;
 }
 
@@ -129,7 +134,7 @@ header nav a:hover {
 
 .hero img {
     border-radius: var(--radius);
-    box-shadow: 0 20px 60px rgba(255,107,53,0.3);
+    box-shadow: 0 20px 60px rgba(93, 255, 53, 0.67);
 }
 
 .hero-buttons {
@@ -155,7 +160,7 @@ header nav a:hover {
 
 .hero-stats strong {
     font-size: 28px;
-    color: var(--primary);
+    color: rgb(3, 101, 3);
 }
 
 .cardapio {
@@ -192,7 +197,7 @@ header nav a:hover {
 
 .menu-grid li img {
     width: 100%;
-    height: 200px;
+    height: 350px;
     object-fit: cover;
 }
 
@@ -237,19 +242,27 @@ header nav a:hover {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 60px;
+    gap: 20px;
     padding: 80px 5%;
     background-color: var(--light);
+
 }
 
 .sobre img {
     border-radius: var(--radius);
     box-sizing: var(--shadow);
+    margin-left: 200px;
+    height: 350px;
 }
 
 .sobre h2 {
-    font-size: 36px;
-    margin-bottom: 20px;
+    font-size: 46px;
+    margin-bottom: 5px;
+}
+
+.sobre p{
+    margin-bottom: 15px;
+
 }
 
 .sobre article {
@@ -266,7 +279,7 @@ header nav a:hover {
 .cta {
     padding: 80px 5%;
     text-align: center;
-    background: linear-gradient(135deg,var(--primary), #e55a2b);
+    background: linear-gradient(135deg,var(--primary), #063102);
 }
 
 .cta h2 {
