@@ -75,7 +75,7 @@ html {
     font-weight: 700;
 }
 
-.logo:hover{
+.logo:hover {
     color: #1bc70e;
 }
 
@@ -218,7 +218,7 @@ header nav a:hover {
     font-size: 20px;
 }
 
-.menu-grid  p {
+.menu-grid p {
     padding: 0 20px;
     font-size: 14px;
     color: var(--gray);
@@ -260,7 +260,7 @@ header nav a:hover {
     margin-bottom: 5px;
 }
 
-.sobre p{
+.sobre p {
     margin-bottom: 15px;
 
 }
@@ -279,7 +279,7 @@ header nav a:hover {
 .cta {
     padding: 80px 5%;
     text-align: center;
-    background: linear-gradient(135deg,var(--primary), #063102);
+    background: linear-gradient(135deg, var(--primary), #063102);
 }
 
 .cta h2 {
@@ -289,14 +289,14 @@ header nav a:hover {
 }
 
 .cta p {
-    color: rgba(255,255,255,0.9);
+    color: rgba(255, 255, 255, 0.9);
     font-size: 18px;
     margin-bottom: 30px;
 }
 
 footer {
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 40px;
     padding: 60px 5% 20px;
     background: var(--dark);
@@ -306,4 +306,110 @@ footer {
 footer .copy {
     grid-column: 1/-1;
     text-align: center;
+}
+
+
+
+
+
+
+@media screen and (max-width: 600px) {
+
+
+
+    .logo {
+        font-size: 28px;
+        margin-left: 130px;
+    }
+
+    header {
+        position: relative;
+    }
+
+    header nav {
+        display: none;
+    }
+  
+
+    .hero-wrapper {
+        padding-top: 20px;
+        background: linear-gradient(135deg, #29cb09, rgba(254, 255, 254, 0.885));
+        border-radius: 100px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-stats {
+        display: none;
+    }
+
+    .hero-stats strong {
+        font-size: 24px;
+    }
+
+    .cardapio {
+        padding: 60px 20px;
+    }
+
+
+    .cardapio h2 {
+        font-size: 40px;
+
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        padding: 60px;
+
+    }
+
+    .menu-grid strong {
+        margin-top: -60px;
+        text-align: center;
+    }
+
+    .menu-grid li img {
+        height: 350px;
+    }
+
+    .sobre {
+        display: none;
+    }
+
+    .cta {
+        padding: 60px 20px;
+    }
+
+    .cta h2 {
+        font-size: 28px;
+    }
+
+    .cta p {
+        font-size: 16px;
+    }
+
+    footer {
+        display: none;
+    }
 }
